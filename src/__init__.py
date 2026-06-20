@@ -1,1 +1,1 @@
-# SmartDrive-AI src package
+# IntelliCar Valuation System src package

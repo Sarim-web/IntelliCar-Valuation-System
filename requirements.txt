@@ -1,7 +1,8 @@
 pandas
-scikit-learn
-joblib
-streamlit
+numpy
 matplotlib
 seaborn
-jupyter
+plotly
+scikit-learn
+streamlit
+joblib
